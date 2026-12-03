@@ -1,3 +1,4 @@
+# bloqueado dia 03/12 as 09h55 por ataques na web_scan_base: 34.146.231.229 com usuario otavio
 # bloqueado dia 03/12 as 09h30 por ataques na mssql: 177.8.173.203
 # bloqueado dia 02/12 as 16h53 por ataques na sondagem: 141.148.216.30
 # bloqueado dia 02/12 as 11h46 por ataques na mssql: 187.31.104.17
@@ -79,7 +80,7 @@
 # bloqueado dia 30/11 as 10h46 por ataques na nginx_scan: 179.190.146.1
 # BLOCK LIST
 # Fonte: auto-block Wazuh -> FortiGate (EVEO + VERKOM-200F)
-# Total: 978 IPs (796 permanentes 🔁)
+# Total: 979 IPs (796 permanentes 🔁)
 # 🔁 PERMANENTES (reincidentes, sem TTL — regra 11/08/2026):
 #   103.154.231.123
 #   103.158.210.80
@@ -1890,4 +1891,8 @@
 186.243.186.154
 206.0.29.250
 #fim da lista de ips atacantes ao sslvpn
+
+#inicio da lista de ips que atacaram web_scan_base
+34.146.231.229
+#fim da lista de ips atacantes ao web_scan_base
 
