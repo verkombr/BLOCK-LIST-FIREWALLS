@@ -1,3 +1,4 @@
+# bloqueado dia 06/12 as 20h16 por ataques na web_scan_base: 100.27.231.175
 # bloqueado dia 06/12 as 19h47 por ataques na web_scan_base: 93.127.202.233
 # bloqueado dia 06/12 as 18h37 por ataques na web_scan_base: 44.243.203.156
 # bloqueado dia 06/12 as 18h08 por ataques na web_scan_sensitive: 104.248.170.106
@@ -214,7 +215,7 @@
 # bloqueado dia 30/11 as 10h46 por ataques na nginx_scan: 179.190.146.1
 # BLOCK LIST
 # Fonte: auto-block Wazuh -> FortiGate (EVEO + VERKOM-200F)
-# Total: 1112 IPs (796 permanentes 🔁)
+# Total: 1113 IPs (796 permanentes 🔁)
 # 🔁 PERMANENTES (reincidentes, sem TTL — regra 11/08/2026):
 #   103.154.231.123
 #   103.158.210.80
@@ -2027,6 +2028,7 @@
 #fim da lista de ips atacantes ao sslvpn
 
 #inicio da lista de ips que atacaram web_scan_base
+100.27.231.175
 104.155.188.40
 104.197.226.227
 128.242.224.30
