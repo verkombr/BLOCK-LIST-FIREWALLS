@@ -1,3 +1,4 @@
+# bloqueado dia 13/12 as 00h34 por ataques na web_scan_base: 172.181.54.99
 # bloqueado dia 13/12 as 00h14 por ataques na web_scan_base: 34.38.171.29
 # bloqueado dia 12/12 as 23h33 por ataques na web_scan_base: 107.22.7.17
 # bloqueado dia 12/12 as 22h13 por ataques na web_scan_base: 104.225.221.197
@@ -365,7 +366,7 @@
 # bloqueado dia 30/11 as 10h46 por ataques na nginx_scan: 179.190.146.1
 # BLOCK LIST
 # Fonte: auto-block Wazuh -> FortiGate (EVEO + VERKOM-200F)
-# Total: 1263 IPs (796 permanentes 🔁)
+# Total: 1264 IPs (796 permanentes 🔁)
 # 🔁 PERMANENTES (reincidentes, sem TTL — regra 11/08/2026):
 #   103.154.231.123
 #   103.158.210.80
@@ -2238,6 +2239,7 @@
 167.172.215.65
 169.150.198.76
 169.150.198.86
+172.181.54.99
 172.212.162.153
 172.70.46.21
 172.71.103.103
