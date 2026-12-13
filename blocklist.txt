@@ -1,3 +1,4 @@
+# bloqueado dia 13/12 as 19h30 por ataques na ftp: 191.243.14.241
 # bloqueado dia 13/12 as 19h30 por ataques na ftp: 187.19.242.11
 # bloqueado dia 13/12 as 19h30 por ataques na ftp: 191.52.243.75
 # bloqueado dia 13/12 as 19h30 por ataques na ftp: 45.176.147.26
