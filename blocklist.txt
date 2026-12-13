@@ -1,3 +1,4 @@
+# bloqueado dia 13/12 as 12h58 por ataques na web_scan_base: 189.51.161.66
 # bloqueado dia 13/12 as 12h58 por ataques na web_scan_base: 170.244.231.250
 # bloqueado dia 13/12 as 12h58 por ataques na web_scan_base: 200.53.207.214
 # bloqueado dia 13/12 as 12h58 por ataques na web_scan_base: 131.108.122.90
