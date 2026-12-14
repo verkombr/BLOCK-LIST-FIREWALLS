@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-14T14:18:54.169258+00:00",
+  "gerado_em": "2026-12-14T14:29:01.248141+00:00",
   "fonte": "auto-block Wazuh rule 61071/5760/5503/5710/2502/11403/60122 -> FortiGate",
   "firewalls": [
     "EVEO",
     "VERKOM-200F"
   ],
   "ttl_dias": 30,
-  "bloqueados": 6161,
-  "permanentes": 796,
+  "bloqueados": 6159,
+  "permanentes": 794,
   "permanentes_ips": [
     "103.154.231.123",
     "103.158.210.80",
@@ -365,8 +365,6 @@
     "192.253.248.115",
     "195.178.110.103",
     "195.178.110.135",
-    "198.51.100.10",
-    "198.51.100.12",
     "198.8.84.3",
     "198.8.94.174",
     "199.102.105.242",
@@ -807,7 +805,7 @@
     "99.79.124.155",
     "99.79.71.26"
   ],
-  "allow_nets": 2063,
+  "allow_nets": 2065,
   "formato": "1 item por linha, comentarios com #",
   "repos": {
     "block": "https://github.com/verkombr/BLOCK-LIST-FIREWALLS.git",
