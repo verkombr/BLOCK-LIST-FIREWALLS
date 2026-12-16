@@ -15,7 +15,6 @@
 # bloqueado dia 15/12 as 14h00 por ataques na web_scan_base: 34.40.127.45
 # bloqueado dia 15/12 as 14h00 por ataques na web_scan_base: 35.188.136.119
 # bloqueado dia 15/12 as 13h50 por ataques na web_scan_sensitive: 104.234.204.22
-# bloqueado dia 15/12 as 13h50 por ataques na vpn ssl: 192.140.71.146
 # bloqueado dia 15/12 as 13h50 por ataques na web_scan_sensitive: 104.28.251.137
 # bloqueado dia 15/12 as 13h50 por ataques na web_scan_sensitive: 34.48.223.50
 # bloqueado dia 15/12 as 13h50 por ataques na mssql: 177.193.215.5
