@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-19T19:10:18.570658+00:00",
+  "gerado_em": "2026-12-19T22:25:39.207061+00:00",
   "fonte": "auto-block Wazuh rule 61071/5760/5503/5710/2502/11403/60122 -> FortiGate",
   "firewalls": [
     "EVEO",
@@ -36,7 +36,7 @@
     "201.3.125.53",
     "201.56.151.30"
   ],
-  "allow_nets": 2069,
+  "allow_nets": 2070,
   "formato": "1 item por linha, comentarios com #",
   "repos": {
     "block": "https://github.com/verkombr/BLOCK-LIST-FIREWALLS.git",
