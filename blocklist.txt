@@ -1,3 +1,61 @@
+# bloqueado dia 24/12 as 01h05 por ataques na web: 179.232.134.190
+# bloqueado dia 24/12 as 01h05 por ataques na web: 138.219.155.197
+# bloqueado dia 24/12 as 01h05 por ataques na web: 200.222.135.94
+# bloqueado dia 24/12 as 01h05 por ataques na web: 179.130.175.23
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.49.186.3
+# bloqueado dia 24/12 as 01h05 por ataques na web: 170.81.156.43
+# bloqueado dia 24/12 as 01h05 por ataques na web: 131.255.9.170
+# bloqueado dia 24/12 as 01h05 por ataques na web: 73.112.110.5
+# bloqueado dia 24/12 as 01h05 por ataques na web: 179.42.57.201
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.198.171.106
+# bloqueado dia 24/12 as 01h05 por ataques na web: 179.42.70.59
+# bloqueado dia 24/12 as 01h05 por ataques na web: 143.255.235.209
+# bloqueado dia 24/12 as 01h05 por ataques na web: 201.74.172.132
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.78.174.85
+# bloqueado dia 24/12 as 01h05 por ataques na web: 45.173.222.108
+# bloqueado dia 24/12 as 01h05 por ataques na web: 168.90.189.214
+# bloqueado dia 24/12 as 01h05 por ataques na web: 200.164.33.4
+# bloqueado dia 24/12 as 01h05 por ataques na web: 128.201.79.123
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.157.249.100
+# bloqueado dia 24/12 as 01h05 por ataques na web: 200.215.243.228
+# bloqueado dia 24/12 as 01h05 por ataques na web: 45.170.22.164
+# bloqueado dia 24/12 as 01h05 por ataques na web: 73.31.161.5
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.87.13.194
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.5.202.226
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.62.254.224
+# bloqueado dia 24/12 as 01h05 por ataques na web: 168.196.162.96
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.111.90.62
+# bloqueado dia 24/12 as 01h05 por ataques na web: 45.188.132.134
+# bloqueado dia 24/12 as 01h05 por ataques na web: 179.125.213.32
+# bloqueado dia 24/12 as 01h05 por ataques na web: 168.194.15.144
+# bloqueado dia 24/12 as 01h05 por ataques na web: 191.128.28.33
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.10.213.120
+# bloqueado dia 24/12 as 01h05 por ataques na web: 131.255.38.238
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.100.120.187
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.144.124.220
+# bloqueado dia 24/12 as 01h05 por ataques na web: 192.141.85.94
+# bloqueado dia 24/12 as 01h05 por ataques na web: 179.187.229.183
+# bloqueado dia 24/12 as 01h05 por ataques na web: 191.6.121.34
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.49.93.251
+# bloqueado dia 24/12 as 01h05 por ataques na web: 179.89.214.209
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.172.216.178
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.33.34.105
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.86.6.39
+# bloqueado dia 24/12 as 01h05 por ataques na web: 71.72.61.54
+# bloqueado dia 24/12 as 01h05 por ataques na web: 189.78.36.191
+# bloqueado dia 24/12 as 01h05 por ataques na web: 24.228.67.81
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.111.237.89
+# bloqueado dia 24/12 as 01h05 por ataques na web: 191.15.9.73
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.73.25.151
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.52.33.116
+# bloqueado dia 24/12 as 01h05 por ataques na web: 168.121.99.26
+# bloqueado dia 24/12 as 01h05 por ataques na web: 187.61.221.177
+# bloqueado dia 24/12 as 01h05 por ataques na web: 177.24.31.1
+# bloqueado dia 24/12 as 01h05 por ataques na web: 189.113.126.252
+# bloqueado dia 24/12 as 01h05 por ataques na web: 189.113.197.126
+# bloqueado dia 24/12 as 01h05 por ataques na web: 191.24.92.191
+# bloqueado dia 24/12 as 01h05 por ataques na web: 45.170.6.128
+# bloqueado dia 24/12 as 01h05 por ataques na web: 45.171.13.12
 # bloqueado dia 23/12 as 16h50 por ataques na web_scan_sensitive: 155.2.219.56
 # bloqueado dia 23/12 as 11h11 por ataques na vpn ssl: 146.70.22.190
 # bloqueado dia 23/12 as 09h31 por ataques na web_scan_base: 34.165.67.32
@@ -379,7 +437,7 @@
 # bloqueado dia 13/12 as 20h57 por ataques na ftp: 200.149.80.154
 # BLOCK LIST
 # Fonte: auto-block Wazuh -> FortiGate (EVEO + VERKOM-200F)
-# Total: 5742 IPs (25 permanentes 🔁)
+# Total: 5767 IPs (25 permanentes 🔁)
 # 🔁 PERMANENTES (reincidentes, sem TTL — regra 11/08/2026):
 #   131.255.152.2
 #   138.185.108.26
@@ -4997,34 +5055,59 @@
 
 #inicio da lista de ips que atacaram web
 128.201.79.123
+131.255.38.238
 131.255.9.170
 138.219.155.197
 143.255.235.209
+168.121.99.26
 168.194.15.144
 168.196.162.96
 168.90.189.214
 170.81.156.43
 177.10.213.120
+177.100.120.187
+177.144.124.220
 177.157.249.100
+177.172.216.178
 177.198.171.106
+177.24.31.1
+177.33.34.105
+177.52.33.116
+177.86.6.39
 177.87.13.194
 179.125.213.32
 179.130.175.23
+179.187.229.183
 179.232.134.190
 179.42.57.201
 179.42.70.59
+187.111.237.89
 187.111.90.62
 187.49.186.3
+187.49.93.251
 187.5.202.226
+187.61.221.177
 187.62.254.224
+187.73.25.151
 187.78.174.85
+189.113.126.252
+189.113.197.126
+189.78.36.191
 191.128.28.33
+191.15.9.73
+191.24.92.191
+191.6.121.34
+192.141.85.94
 200.164.33.4
 200.215.243.228
 200.222.135.94
 201.74.172.132
+24.228.67.81
 45.170.22.164
+45.170.6.128
+45.171.13.12
 45.188.132.134
+71.72.61.54
 73.112.110.5
 73.31.161.5
 #fim da lista de ips atacantes ao web
