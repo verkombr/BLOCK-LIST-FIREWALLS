@@ -1,13 +1,13 @@
 {
   "versao": 1,
-  "gerado_em": "2027-01-02T04:20:16.285478+00:00",
+  "gerado_em": "2027-01-02T04:20:20.284487+00:00",
   "fonte": "auto-block Wazuh rule 61071/5760/5503/5710/2502/11403/60122 -> FortiGate",
   "firewalls": [
     "EVEO",
     "VERKOM-200F"
   ],
   "ttl_dias": 30,
-  "bloqueados": 6059,
+  "bloqueados": 6060,
   "permanentes": 26,
   "permanentes_ips": [
     "131.255.152.2",
